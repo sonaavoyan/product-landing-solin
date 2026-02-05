@@ -1,10 +1,10 @@
 # LUMIÈRE Jewelry — Product Landing Page
 
-A modern, responsive landing page for a luxury jewelry brand showcasing collections, benefits, testimonials, and pricing tiers.
+A modern, responsive landing page for a luxury jewelry brand showcasing collections, benefits, testimonials, and pricing tiers with enhanced UX features.
 
 ## 🌟 Features
 
-### Version 1.0
+### Version 1.0 (Base)
 - Responsive hero section with elegant gradient background
 - Product showcase with 3 signature collections
 - Benefits section highlighting unique value propositions
@@ -14,6 +14,15 @@ A modern, responsive landing page for a luxury jewelry brand showcasing collecti
 - Smooth scroll navigation
 - Fade-in animations on scroll
 - Mobile-first responsive design
+
+### Version 2.0 (UX Enhancements - MERGED)
+- **Sticky Navigation Bar** - Navbar stays visible when scrolling
+- **Active Section Highlighting** - Current section is highlighted in navbar with underline indicator
+- **Smooth Scroll** - Seamless navigation between sections
+- **Interactive CTA Modal** - "Explore Collections" button opens subscription form
+- **Form Validation** - Real-time validation for name and email fields
+- **Multiple Close Options** - Close modal with button, backdrop click, or Escape key
+- **Improved User Experience** - Enhanced interactivity throughout the page
 
 ## 🚀 How to Run Locally
 
@@ -35,27 +44,46 @@ python -m http.server 8000
 
 ```
 product-landing-solin/
-├── index.html          # Main HTML structure
-├── styles.css          # Styling and responsive design
-├── app.js              # JavaScript functionality
-├── assets/             # Images and icons (to be added)
+├── index.html          # Main HTML structure with semantic markup
+├── styles.css          # Complete styling and responsive design
+├── app.js              # JavaScript for interactivity and UX features
+├── assets/             # Images and icons (placeholder gradients currently)
+├── .gitignore          # Git ignore file
 └── README.md           # Project documentation
 ```
 
 ## 🛠️ Technologies Used
 
-- HTML5 (Semantic markup)
-- CSS3 (Flexbox, Grid, Gradients, Animations)
-- Vanilla JavaScript (ES6+)
-- Responsive Design principles
+- **HTML5** - Semantic markup and accessibility
+- **CSS3** - Flexbox, Grid, Gradients, Animations, Smooth transitions
+- **JavaScript (ES6+)** - DOM manipulation, event handling, form validation
+- **Responsive Design** - Mobile-first approach with breakpoints
+
+## 🎨 Design Features
+
+- Modern gradient color schemes
+- Smooth animations and transitions
+- Glassmorphism effects (backdrop blur)
+- Interactive hover states
+- Professional typography
+- Accessible color contrasts
 
 ## 👥 Team
 
-- Solin
+- Sona
 
-## 🔗 Live Demo
+## 🔗 Links
 
-Coming soon! (Will be deployed on Netlify)
+- **GitHub Repository**: [product-landing-solin](https://github.com/YOUR-USERNAME/product-landing-solin)
+- **Live Demo**: Coming soon! (Will be deployed on Netlify)
+
+## 📋 Development Workflow
+
+This project follows a professional Git workflow with:
+- Feature branches for new functionality
+- Pull requests for code review
+- Semantic commit messages
+- Version tags for releases
 
 ---
 
