@@ -8,15 +8,16 @@
 </head>
 <body>
     <!-- Header -->
-    <header>
+    <header class="sticky-header">
         <nav class="navbar">
             <div class="logo">LUMIÈRE</div>
             <ul class="nav-links">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#products">Collections</a></li>
-                <li><a href="#benefits">Why Us</a></li>
-                <li><a href="#testimonials">Reviews</a></li>
-                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#products" class="nav-link">Collections</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#benefits" class="nav-link">Why Us</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
             </ul>
         </nav>
     </header>
@@ -26,7 +27,7 @@
         <div class="hero-content">
             <h1 class="hero-title">Timeless Elegance</h1>
             <p class="hero-tagline">Handcrafted jewelry that tells your unique story</p>
-            <button class="cta-btn">Explore Collections</button>
+            <button class="cta-btn" id="openModal">Explore Collections</button>
         </div>
     </section>
 
@@ -51,6 +52,69 @@
             </div>
         </div>
     </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title">Our Collection Gallery</h2>
+        
+        <!-- Filter Buttons -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="rings">Rings</button>
+            <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+            <button class="filter-btn" data-filter="earrings">Earrings</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="rings">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);"></div>
+                <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="necklaces">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="earrings">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="rings">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="necklaces">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);"></div>
+                <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="earrings">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);"></div>
+                <div class="gallery-overlay">
+                    <span class="view-icon">🔍</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <button class="lightbox-nav prev">&#10094;</button>
+        <button class="lightbox-nav next">&#10095;</button>
+        <div class="lightbox-content">
+            <div class="lightbox-image"></div>
+        </div>
+    </div>
 
     <!-- Benefits Section -->
     <section id="benefits" class="benefits">
@@ -150,6 +214,28 @@
             <p>&copy; 2024 LUMIÈRE Jewelry. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- CTA Modal -->
+    <div id="ctaModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Get Started with LUMIÈRE</h2>
+            <p>Join our exclusive community and receive updates on new collections</p>
+            <form id="ctaForm" class="cta-form">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <button type="submit" class="submit-btn">Subscribe Now</button>
+            </form>
+        </div>
+    </div>
 
     <script src="app.js"></script>
 </body>
